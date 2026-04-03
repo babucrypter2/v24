@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="損益台帳" />
+    <meta name="description" content="📒損益台帳 - 暗号資産の確定申告サポートアプリ" />
+    <!--
+      Content Security Policy
+      - script-src 'self'             : 外部スクリプト・eval・インラインスクリプト完全禁止
+      - style-src 'self' 'unsafe-inline': ReactのJSXインラインstyle属性に必要
+      - connect-src                   : 為替APIのみ外部通信許可
+      - img-src 'self' data:          : SVGファビコン・PNGアイコン等
+      - manifest-src 'self'           : manifest.jsonの読み込みを許可（PWA機能に必要）
+      - base-uri 'self'               : baseタグ注入によるURLハイジャック防止
+      - default-src 'none'            : 上記以外すべてブロック
+      - frame-ancestors 'none'        : iframeへの埋め込み禁止（クリックジャッキング対策）
+      - form-action 'none'            : フォームの外部送信禁止
+    -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://open.er-api.com; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'none';" />
+    <title>📒損益台帳</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
